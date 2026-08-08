@@ -1,6 +1,6 @@
 # kgcs-server
 
-Serves grounded cybersecurity answers from the KGCS graph. Part of [Ariadna](../README.md).
+Serves grounded cybersecurity answers from the KGCS graph. Part of the [Ariadna-KGCS organization](https://github.com/Ariadna-KGCS).
 
 ## How it works
 
