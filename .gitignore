@@ -19,3 +19,6 @@ spec/
 # Local tooling binaries (downloaded by contributors, not project source)
 gitleaks.exe
 gitleaks
+
+# Local Neo4j dumps
+mcp/*.dump
