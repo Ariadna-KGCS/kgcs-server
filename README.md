@@ -58,6 +58,6 @@ The KGCS graph can be queried directly from Claude (Desktop / Cowork) through th
 
 ## Status
 
-Migrated from the seed repo (Release B baseline). **450/450 tests green in CI** (the remaining 18 of the historical 468 are ETL tests, in `kgcs-pipeline`), plus 25/25 JSON Schema contract checks (`tools/verify_schemas.py`) — `Test` workflow added 2026-07-27, run green on `main`. Pinned to `kgcs-spec` **v1.0.0**. Docs under `docs/` (architecture, agents, security, release history). **Public since 2026-07-27**; independent `gitleaks` scan clean.
+Migrated from the seed repo (Release B baseline). **450/450 tests green in CI** (the remaining 18 of the historical 468 are ETL tests, in `kgcs-pipeline`), plus 36/36 JSON Schema contract checks (`tools/verify_schemas.py`) — `Test` workflow added 2026-07-27, run green on `main`. Pinned to `kgcs-spec` **v1.0.0**. Docs under `docs/` (architecture, agents, security, release history). **Public since 2026-07-27**; independent `gitleaks` scan clean.
 
 `Build and Deploy` is gated to manual dispatch only (2026-07-27) — it builds+pushes Docker images to Azure infra that doesn't exist yet (`kgcs-infra` is dormant by design), so it no longer runs automatically on push.
