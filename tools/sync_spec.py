@@ -10,8 +10,9 @@ Usage:
 
 Options:
     --url URL   Git URL/path of kgcs-spec. Defaults to $KGCS_SPEC_URL,
-                falling back to ../kgcs-spec (pre-publication sibling repo;
-                the clone happens AT THE TAG, never from a working tree).
+                falling back to the public GitHub repository. A local path
+                is used only when given explicitly; the clone happens AT
+                THE TAG, never from a working tree.
     --check     Don't sync; exit 1 if spec/ is missing or does not match
                 SPEC_VERSION (fast guard for pre-test hooks).
 """
@@ -82,12 +83,8 @@ GITHUB_SPEC_URL = "https://github.com/Ariadna-KGCS/kgcs-spec.git"
 
 
 def default_spec_url() -> str:
-    """$KGCS_SPEC_URL, else sibling ../kgcs-spec if present, else GitHub."""
-    env = os.environ.get("KGCS_SPEC_URL")
-    if env:
-        return env
-    sibling = ROOT.parent / "kgcs-spec"
-    return str(sibling) if sibling.is_dir() else GITHUB_SPEC_URL
+    """$KGCS_SPEC_URL, else the public GitHub repository."""
+    return os.environ.get("KGCS_SPEC_URL") or GITHUB_SPEC_URL
 
 
 def main() -> int:
