@@ -1,8 +1,8 @@
 # Contributing to kgcs-server
 
-Thanks for looking at KGCS. This repo is in **private preview** (launched 2026-07-27,
-built on the frozen `kgcs-spec` v1.0.0 baseline) — expect things to move, and please
-read this before opening an issue or PR.
+Thanks for looking at KGCS. This repo has been public since 2026-07-27 and is built
+on the frozen `kgcs-spec` v1.0.0 baseline — expect things to move, and please read
+this before opening an issue or PR.
 
 ## Before anything else
 
@@ -26,8 +26,8 @@ Open a GitHub issue. Include:
 - Your environment: OS, Neo4j version (community/enterprise), whether you loaded the
   graph via the dump (Option A) or the pipeline (Option B).
 
-During the private preview, **friction reports on the install/quickstart path are as
-valuable as code bugs** — this is exactly what the preview is for.
+**Friction reports on the install/quickstart path are as valuable as code bugs**: if
+the quickstart did not work for you as written, that is a bug.
 
 ## Proposing a change
 
@@ -51,7 +51,7 @@ valuable as code bugs** — this is exactly what the preview is for.
 
 - Not a place for spec/ontology changes — those belong in `kgcs-spec`; this repo
   only ever *consumes* a pinned release via `SPEC_VERSION`.
-- Not a hosted service — every private-preview user runs their own local instance.
+- Not a hosted service — everyone runs their own local instance.
   There's no shared deployment to file infrastructure issues against.
 - `mcp/` (the native KGCS MCP server, Roadmap v3 · F3) is an empty skeleton for now;
   the working MCP path today is the generic `mcp-neo4j-cypher` server described in

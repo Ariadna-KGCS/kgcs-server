@@ -1,4 +1,4 @@
-# KGCS MCP — Guia ràpida de 5 minuts (Private Preview)
+# KGCS MCP — Guia ràpida de 5 minuts
 
 Aquest és el camí curt: tenir un graf de KGCS funcionant en local i consultar-lo des
 del teu propi Claude Desktop. Sense executar cap pipeline, sense hores esperant
@@ -8,7 +8,7 @@ descàrregues de dades — restaures un dump de base de dades ja fet i et connec
 cosa d'aquí sota no coincideix amb el que veus, o topes amb un error que no hi surt,
 la referència completa — totes les opcions, tots els casos d'error — la tens a
 [`install-guide.md`](install-guide.md). Aquesta pàgina només cobreix el camí que
-necessites per a la private preview.
+necessites per començar.
 
 **Temps:** ~10-15 minuts, la major part esperant una descàrrega.
 

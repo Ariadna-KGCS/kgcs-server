@@ -1,4 +1,4 @@
-# KGCS MCP — 5-Minute Quickstart (Private Preview)
+# KGCS MCP — 5-Minute Quickstart
 
 This is the short path: get a KGCS graph running locally and query it from your own
 Claude Desktop app. No pipeline runs, no waiting hours for data downloads — you
@@ -7,7 +7,7 @@ restore a ready-made database dump and connect to it.
 **Who this is for.** SOC analysts trying KGCS for the first time. If something below
 doesn't match what you see, or you hit an error not covered here, the full reference
 — every option, every failure mode — lives in [`install-guide.md`](install-guide.md).
-This page only covers the one path you need for the private preview.
+This page only covers the one path you need to get started.
 
 **Time:** ~10-15 minutes, most of it waiting for a download.
 
